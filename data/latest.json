@@ -1,34 +1,34 @@
 {
-  "updatedAt": "2026-12-12T05:25:11.655Z",
+  "updatedAt": "2026-12-12T06:34:47.900Z",
   "results": [
     {
       "service": "congress",
       "label": "Congress.gov API",
       "category": "congressional",
-      "checkedAt": "2026-12-12T05:24:56.318Z",
+      "checkedAt": "2026-12-12T06:34:27.532Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 438,
+      "responseTime": 489,
       "failures": []
     },
     {
       "service": "fec",
       "label": "FEC OpenFEC",
       "category": "congressional",
-      "checkedAt": "2026-12-12T05:24:56.351Z",
+      "checkedAt": "2026-12-12T06:34:27.574Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 503,
+      "responseTime": 546,
       "failures": []
     },
     {
       "service": "senate-lda",
       "label": "Senate LDA",
       "category": "congressional",
-      "checkedAt": "2026-12-12T05:24:56.352Z",
+      "checkedAt": "2026-12-12T06:34:27.576Z",
       "status": "unhealthy",
       "statusCode": null,
-      "responseTime": 137,
+      "responseTime": 106,
       "failures": [
         "request failed: fetch failed"
       ]
@@ -37,37 +37,37 @@
       "service": "govinfo",
       "label": "GovInfo API",
       "category": "congressional",
-      "checkedAt": "2026-12-12T05:24:56.353Z",
+      "checkedAt": "2026-12-12T06:34:27.577Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 1944,
+      "responseTime": 2480,
       "failures": []
     },
     {
       "service": "federal-register",
       "label": "Federal Register",
       "category": "federal",
-      "checkedAt": "2026-12-12T05:24:56.354Z",
+      "checkedAt": "2026-12-12T06:34:27.578Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 382,
+      "responseTime": 297,
       "failures": []
     },
     {
       "service": "usaspending",
       "label": "USAspending.gov",
       "category": "federal",
-      "checkedAt": "2026-12-12T05:24:56.355Z",
+      "checkedAt": "2026-12-12T06:34:27.579Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 746,
+      "responseTime": 530,
       "failures": []
     },
     {
       "service": "openstates",
       "label": "Open States v3",
       "category": "federal",
-      "checkedAt": "2026-12-12T05:24:56.489Z",
+      "checkedAt": "2026-12-12T06:34:27.681Z",
       "status": "skipped",
       "statusCode": null,
       "responseTime": null,
@@ -78,7 +78,7 @@
       "service": "census",
       "label": "Census Bureau ACS",
       "category": "federal",
-      "checkedAt": "2026-12-12T05:24:56.489Z",
+      "checkedAt": "2026-12-12T06:34:27.682Z",
       "status": "skipped",
       "statusCode": null,
       "responseTime": null,
@@ -89,69 +89,71 @@
       "service": "bls",
       "label": "BLS Public Data API",
       "category": "federal",
-      "checkedAt": "2026-12-12T05:24:56.489Z",
+      "checkedAt": "2026-12-12T06:34:27.682Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 338,
+      "responseTime": 288,
       "failures": []
     },
     {
       "service": "cisa-kev",
       "label": "CISA KEV Catalog",
       "category": "natsec",
-      "checkedAt": "2026-12-12T05:24:56.736Z",
+      "checkedAt": "2026-12-12T06:34:27.876Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 232,
+      "responseTime": 131,
       "failures": []
     },
     {
       "service": "nvd",
       "label": "NVD (NIST)",
       "category": "natsec",
-      "checkedAt": "2026-12-12T05:24:56.758Z",
-      "status": "healthy",
+      "checkedAt": "2026-12-12T06:34:27.969Z",
+      "status": "degraded",
       "statusCode": 200,
-      "responseTime": 136,
-      "failures": []
+      "responseTime": 19800,
+      "failures": [
+        "slow: 19,800ms exceeds 10,000ms budget"
+      ]
     },
     {
       "service": "state-travel",
       "label": "State Dept Travel",
       "category": "natsec",
-      "checkedAt": "2026-12-12T05:24:56.827Z",
+      "checkedAt": "2026-12-12T06:34:28.011Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 270,
+      "responseTime": 96,
       "failures": []
     },
     {
       "service": "gdelt",
       "label": "GDELT Project",
       "category": "natsec",
-      "checkedAt": "2026-12-12T05:24:56.854Z",
-      "status": "degraded",
-      "statusCode": 200,
-      "responseTime": 14711,
+      "checkedAt": "2026-12-12T06:34:28.022Z",
+      "status": "rate-limited",
+      "statusCode": 429,
+      "responseTime": 11642,
       "failures": [
-        "slow: 14,711ms exceeds 10,000ms budget"
+        "rate limited (HTTP 429)"
       ]
     },
     {
       "service": "celestrak",
       "label": "CelesTrak NORAD",
       "category": "natsec",
-      "checkedAt": "2026-12-12T05:24:56.894Z",
+      "checkedAt": "2026-12-12T06:34:28.107Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 402,
+      "responseTime": 526,
       "failures": []
     },
     {
       "service": "acled",
       "label": "ACLED",
       "category": "natsec",
-      "checkedAt": "2026-12-12T05:24:56.972Z",
+      "checkedAt": "2026-12-12T06:34:28.109Z",
       "status": "skipped",
       "statusCode": null,
       "responseTime": null,
@@ -162,17 +164,17 @@
       "service": "sec-edgar",
       "label": "SEC EDGAR",
       "category": "financial",
-      "checkedAt": "2026-12-12T05:24:56.972Z",
+      "checkedAt": "2026-12-12T06:34:28.109Z",
       "status": "healthy",
       "statusCode": 200,
-      "responseTime": 225,
+      "responseTime": 260,
       "failures": []
     },
     {
       "service": "quiver",
       "label": "Quiver Quantitative",
       "category": "financial",
-      "checkedAt": "2026-12-12T05:24:57.097Z",
+      "checkedAt": "2026-12-12T06:34:28.121Z",
       "status": "skipped",
       "statusCode": null,
       "responseTime": null,
